@@ -9,7 +9,7 @@ let siteDescription = "A blog"
 let siteBaseUrl = "https://zflathers.github.io"  // No trailing slash. Include repo name if using project pages.
 let siteLanguage = "en"
 let siteAuthor = ""  // Optional, used in RSS feed and meta tags
-"" let siteImage = "assets/avatar.jpg"  // Optional, preview image for social shares (og:image), relative to site root. "" disables
+let siteImage = "assets/avatar.jpg"  // Optional, preview image for social shares (og:image), relative to site root. "" disables
 
 // --- Interface text (translate these if your blog is not in English) ---
 let blogEntriesHeading = "Blog Entries"  // Section heading above the post list on the front page
