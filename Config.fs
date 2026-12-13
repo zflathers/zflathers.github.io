@@ -4,20 +4,20 @@ open System.IO
 
 // --- Site metadata (edit these for your site) ---
 // Only change the values in quotes - the rest is just labels.
-let siteTitle = "SkunkHTML"
-let siteDescription = "The simplest blog on GitHub Pages. Fork, enable Pages, write Markdown."
-let siteBaseUrl = "https://mg0x7be.github.io/skunk-html"  // No trailing slash. Include repo name if using project pages.
+let siteTitle = "Consider the Following"
+let siteDescription = "A blog"
+let siteBaseUrl = "https://zflathers.github.io"  // No trailing slash. Include repo name if using project pages.
 let siteLanguage = "en"
 let siteAuthor = ""  // Optional, used in RSS feed and meta tags
-let siteImage = "assets/avatar.jpg"  // Optional, preview image for social shares (og:image), relative to site root. "" disables
+"" let siteImage = "assets/avatar.jpg"  // Optional, preview image for social shares (og:image), relative to site root. "" disables
 
 // --- Interface text (translate these if your blog is not in English) ---
-let blogEntriesHeading = "blog entries"  // Section heading above the post list on the front page
+let blogEntriesHeading = "Blog Entries"  // Section heading above the post list on the front page
 let publishedOnText = "Published on"  // Shown before the date at the end of each post
 let untitledPageTitle = "No Title"  // Fallback title for pages without a # heading
-let notFoundTitle = "Page not found"  // Browser tab title of the 404 page
+let notFoundTitle = "Page Not Found"  // Browser tab title of the 404 page
 let notFoundMessage = "This page does not exist or has been moved."  // 404 page text
-let notFoundBackText = "Back to the front page"  // 404 page link text
+let notFoundBackText = "Back to the front page."  // 404 page link text
 
 // --- Folder layout (you normally don't need to touch these) ---
 let sourceDir = __SOURCE_DIRECTORY__
